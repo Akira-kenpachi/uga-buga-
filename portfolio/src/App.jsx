@@ -32,7 +32,7 @@ function App() {
 
         <Secao id="sobre">
           <p className="etiqueta-secao">01 / sobre</p>
-          <h2 className="secao__titulo">Sou davi</h2>
+          <h2 className="secao__titulo">Sou David Carlos</h2>
           <div className="sobre">
             <Perfil
               nome={perfil.nome}

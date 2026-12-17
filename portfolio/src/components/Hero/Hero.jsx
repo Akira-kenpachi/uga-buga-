@@ -11,7 +11,11 @@ function Hero({ nome, cargo, resumo, cidade }) {
                         <span>.</span>
                     </h1>
                     <p className="hero__cargo">{cargo} </p>
-                    <p className="hero__resumo">{resumo} </p>
+                    <div className="hero__resumo">
+                        {resumo.split('\n\n').map((paragrafo) => (
+                            <p key={paragrafo}>{paragrafo}</p>
+                        ))}
+                    </div>
                     <div className="hero__acoes">
                         <a className="botao botao--primario" href="projetos">
                             ver projetos <Icone nome="seta" tamanho={18} />

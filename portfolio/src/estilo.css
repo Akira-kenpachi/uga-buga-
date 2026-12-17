@@ -1213,6 +1213,14 @@ main > .secao:last-child {
   color: var(--texto-suave);
 }
 
+.hero__resumo p {
+  margin: 0;
+}
+
+.hero__resumo p + p {
+  margin-top: 16px;
+}
+
 /* .hero__acoes
    O QUE É: Linha com os dois botões do Hero.
    ONDE: Hero (aula 29): "ver projetos" e "falar comigo".
